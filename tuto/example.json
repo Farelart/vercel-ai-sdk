@@ -1,0 +1,19 @@
+{
+    "recipe": {
+        "name": "Chocolate Cake",
+        "ingredients": [
+            {
+                "name": "flour",
+                "quantity": "2 cups"
+            },
+            {
+                "name": "sugar",
+                "quantity": "2 cups"
+            }
+        ],
+        "steps": [
+            "Preheat the oven to 350 degrees F (175 degrees C).",
+            "Mix the flour, sugar, cocoa powder, baking powder, and salt together in a bowl."
+        ]
+    }
+}
